@@ -1,5 +1,61 @@
 [
   {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-leykes-nyxtes-enos-klooun-tou-vasili-katsikonouri-sto-theatro-mavili-21-12-2026-stis-2100/",
+    "eventTitle": "“Λευκές νύχτες ενός κλόουν” του Βασίλη Κατσικονούρη στο Θέατρο Μαβίλη – 21/12/2026 στις 21:00",
+    "winners": [
+      "ΑΘΗΝΑ ΤΣΕΝΤΙΔΟΥΒΑΣΙΛΗΣ ΤΖΑΝΑΤΟΥΣΧΡΥΣΑ ΜΠΑΡΤΖΩΚΑΕΥΑΓΓΕΛΟΣ ΖΕΤΗΣΕΛΕΝΗ ΜΠΑΜΠΑΛΙΑΡΗ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-thanatos-enos-ithopoiou-apo-tin-omada-dulcinea-sto-theatro-apothiki-21-12-2026-stis-2100/",
+    "eventTitle": "“O θάνατος ενός ηθοποιού” από την ομάδα Dulcinea στο Θέατρο Αποθήκη – 21/12/2026 στις 21:00",
+    "winners": [
+      "ΧΡΉΣΤΟΣ ΡΑΜΑΝΤΆΝΗΣΕΙΡΗΝΗ ΔΙΓΕΝΗΑΡΙΣΤΕΙΔΗΣ ΜΑΛΚΟΤΣΗΣΒΑΙΑ ΜΑΤΣΚΑΑΡΙΣΤΕΙΔΗΣ ΡΙΖΟΠΟΥΛΟΣΣΑΡΡΑ ΚΟΝΤΑΞΗΑΓΗΣΙΛΑΟΣ ΖΕΡΒΟΠΑΝΟΣΑΓΓΕΛΟΣ ΟΙΚΟΝΟΜΙΔΗΣΑΘΑΝΑΣΙΑ ΜΕΘΟΔΙΟΥΙΡΙΣ ΑΝΔΡΙΑΝΟΠΟΥΛΟΥ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-mpalanta-enos-eyaisthitou-dimiou-ena-miouzikal-tribute-stous-monty-pythons-sto-theatro-olvio-21-12-2026-stis-2100/",
+    "eventTitle": "“Η Μπαλάντα ενός ευαίσθητου δήμιου” Ένα μιούζικαλ tribute στους Monty Pythons στο Θέατρο Olvio – 21/12/2026 στις 21:00",
+    "winners": [
+      "ΖΕΤΑ ΤΣΩΛΗΘΕΟΔΩΡΑ ΣΥΜΕΩΝΙΔΟΥΑΘΗΝΑ ΦΛΕΓΚΑΤΑΝΙΑ ΜΟΥΤΑΦΗΓΕΡΑΣΙΜΟΣ ΚΑΙΛΟΓΛΟΥ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-ypothesi-loursin-tou-eugene-labiche-sto-theatro-mikros-kerameikos-21-12-2026-stis-2115/",
+    "eventTitle": "“Υπόθεση Λούρσιν” του Eugène Labiche στο Θέατρο Μικρός Κεραμεικός – 21/12/2026 στις 21:15",
+    "winners": [
+      "ΓΕΩΡΓΙΑ ΑΓΓΕΛΑΚΟΠΟΥΛΟΥΑΝΝΑ ΣΑΚΕΛΛΙΟΥΜΑΡΙΑ ΠΑΠΠΑ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-synthetis-nikitas-vostanis-synanta-ton-apostolo-kaldara-sti-mousiki-skini-1002-nyxtes-21-12-2026-stis-2130/",
+    "eventTitle": "Ο συνθέτης Νικήτας Βοστάνης συναντά τον Απόστολο Καλδάρα στη Μουσική σκηνή 1002 Νύχτες – 21/12/2026 στις 21:30",
+    "winners": [
+      "ΧΡΥΣΟΥΛΑ ΠΡΕΦΟΥΜΟΓΙΩΡΓΟΣ ΑΝΔΡΕΟΥ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-maria-papageorgiou-sto-stayro-tou-notou-21-12-2026-stis-2000/",
+    "eventTitle": "Η Μαρία Παπαγεωργίου στο Σταυρό του Νότου – 21/12/2026 στις 20:00",
+    "winners": [
+      "ΜΑΡΙΑ ΑΝΑΣΤΑΣΙΟΥΕΙΡΗΝΗ ΠΑΝΤΑΖΑΤΟΥ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-kelly-tis-vasilikis-vlaxou-gia-2i-sezon-sto-mikro-gkloria-21-12-2026-stis-2100/",
+    "eventTitle": "“Κέλλυ” της Βασιλικής Βλάχου για 2η σεζόν στο Μικρό Γκλόρια – 21/12/2026 στις 21:00",
+    "winners": [
+      "ΠΑΡΑΣΚΕΥΗ ΖΑΦΕΙΡΟΠΟΥΛΟΥΜΑΡΙΑ ΤΑΛΙΑΔΟΥΡΗΚΑΤΕΡΙΝΑ ΜΑΓΚΛΑΡΙΝΟΥΠΑΝΟΣ ΖΑΦΕΙΡΗΣΜΑΡΙΑΛΕΝΑ ΔΕΛΗΓΙΑΝΝΙΔΗ"
+    ]
+  },
+  {
+    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-aleksandros-ktistakis-kai-o-giannis-malamas-sto-stayro-tou-notou-club-21-12-2026-stis-2100/",
+    "eventTitle": "Ο Αλέξανδρος Κτιστάκης και ο Γιάννης Μάλαμας στο Σταυρό του Νότου CLUB – 21/12/2026 στις 21:00",
+    "winners": [
+      "ΧΑΡΙΚΛΕΙΑ ΚΟΥΤΣΟΥΚΗΑΓΓΕΛΙΚΗ ΚΡΑΝΙΑ"
+    ]
+  },
+  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-trompetistas-synthetis-andreas-polyzogopoulos-sto-half-note-jazz-club-20-12-2026-stis-2130/",
     "eventTitle": "Ο τρομπετίστας & συνθέτης Ανδρέας Πολυζωγόπουλος στο Half Note Jazz Club – 20/12/2026 στις 21:30",
     "winners": [
@@ -14,31 +70,10 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-roua-mat-tou-giorgou-kleanthous-sto-theatro-nous-19-12-2026-stis-2100/",
-    "eventTitle": "“ΡΟΥΑ ΜΑΤ” του Γιώργου Κλεάνθους στο Θέατρο Noūs – 19/12/2026 στις 21:00",
-    "winners": [
-      "ΒΆΙΟΣ ΑΝΔΡΙΏΤΗΣΒΑΓΓΈΛΗΣ ΣΑΒΒΑΚΗΣΚΏΣΤΑΣ ΒΑΚΑΣΑΡΓΎΡΗΣ ΝΆΣΚΑΣΓΙΆΝΝΗΣ ΚΑΔΊΤΗΣΓΙΏΡΓΟΣ ΜΠΟΝΆΚΗΣΧΆΡΗΣ ΤΡΑΦΑΛΉΣΛΟΥΚΆΣ ΠΑΡΙΣΗΣΠΑΝΑΓΙΏΤΗΣ ΚΡΟΚΙΔΗΣΜΗΝΆΣ ΚΑΡΤΑΛΗΣ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-noumero-21-tis-xristinas-lampousi-sto-mikro-gkloria-20-12-2026-stis-1800/",
     "eventTitle": "“Νούμερο 21” της Χριστίνας Λαμπούση στο Μικρό Γκλόρια – 20/12/2026 στις 18:00",
     "winners": [
       "ΕΛΕΝΗ ΝΤΟΥΣΑΕΛΕΝΗ ΡΗΓΑΝΑΓΑΡΥΦΑΛΛΙΆ ΣΒΆΡΝΑΕΙΡΗΝΗ  ΜΠΕΡΗ ΚΥΡΙΑΚΗ  ΒΑΒΟΥΡΑΚΗ ΑΝΤΩΝΗΣ ΚΑΡΑΝΤΩΝΙΟΥΒΑΣΙΛΙΚΉ ΝΊΚΟΥΑΡΕΤΗ ΜΗΝΔΡΙΝΟΥΚΑΤΕΡΊΝΑ ΖΗΕΙΡΗΝΗ ΧΛΩΡΟΚΩΣΤΑ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-noumero-21-tis-xristinas-lampousi-sto-mikro-gkloria-19-12-2026-stis-1800/",
-    "eventTitle": "“Νούμερο 21” της Χριστίνας Λαμπούση στο Μικρό Γκλόρια – 19/12/2026 στις 18:00",
-    "winners": [
-      "ΛΟΥΚΙΑ ΜΠΑΖΟΥΜΑΡΙΑ ΚΑΠΟΔΙΣΤΡΙΑΤΆΚΗΣ  ΧΥΤΉΡΗΣ ΕΛΙΝΑ ΜΑΥΡΙΔΟΥΣΠΥΡΙΔΟΥΛΑ ΣΤΕΡΓΙΟΥΜΑΡΙΤΙΝΑ ΦΑΚΑΤΣΕΛΗΠΑΡΑΣΚΕΥΗ ΜΟΥΡΤΟΥΜΥΡΣΙΝΗ ΚΑΛΛΙΒΙΩΤΗΜΕΛΙΝΑ ΜΕΛΕΤΟΠΟΥΛΟΥΜΑΡΙΑ ΤΖΙΩΡΤΖΙΩΤΗ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-limni-ton-kyknon-tis-giotas-tzouani-sto-theatro-aylaia-19-12-2026-stis-1700/",
-    "eventTitle": "“Η Λίμνη των Κύκνων” της Γιώτας Τζουάνη στο Θέατρο Αυλαία – 19/12/2026 στις 17:00",
-    "winners": [
-      "ΝΊΚΟΣ  ΚΟΥΚΟΡΊΝΗΣ ΙΩΆΝΝΗΣ  ΑΛΕΞΌΠΟΥΛΟΣ ΣΤΑΥΡΟΥΛΑ ΨΑΡΡΑ"
     ]
   },
   {
@@ -63,13 +98,6 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-ata-ata-xromata-apo-tin-omada-vaby-theater-sto-theatro-eler-19-12-2026-stis-1200/",
-    "eventTitle": "“Άτα Άτα Χρώματα” από την ομάδα Βaby Τheater στο Θέατρο ΕΛΕΡ – 19/12/2026 στις 12:00",
-    "winners": [
-      "ΚΥΡΙΑΚΗ ΑΝΔΡΙΑΝΗ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-panagiotis-margaris-mesogeios-sto-theatre-of-the-no-20-12-2026-stis-2030/",
     "eventTitle": "Παναγιώτης Μάργαρης “Μεσόγειος” στο Theatre Of The No – 20/12/2026 στις 20:30",
     "winners": [
@@ -81,27 +109,6 @@
     "eventTitle": "Ο Γιάννης Κότσιρας στο Σταυρό του Νότου – 20/12/2026 στις 20:30",
     "winners": [
       "ΕΥΤΥΧΙΑ ΜΕΓΑΓΙΑΝΝΗΑΓΓΕΛΙΚΗ  ΦΙΛΙΠΠΑ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-giannis-kotsiras-sto-stayro-tou-notou-19-12-2026-stis-2130/",
-    "eventTitle": "Ο Γιάννης Κότσιρας στο Σταυρό του Νότου – 19/12/2026 στις 21:30",
-    "winners": [
-      "ΛΙΝΑ ΛΑΛΕΧΟΥΕΥΑΓΓΕΛΙΑ ΦΟΥΝΤΑ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-leonidas-mpalafas-sto-stayro-tou-notou-19-12-2026-stis-22-00/",
-    "eventTitle": "Ο Λεωνίδας Μπαλάφας στο Σταυρό του Νότου – 19/12/2026 στις 22.00",
-    "winners": [
-      "ΚΩΝΣΤΑΝΤΊΝΟΣ  ΓΙΑΝΝΌΠΟΥΛΟΣ ΕΛΊΖΑ  ΜΠΑΣΆΚΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-nefeli-fasouli-sto-stayro-tou-notou-19-12-2026-stis-2100/",
-    "eventTitle": "Η Νεφέλη Φασούλη στο Σταυρό του Νότου – 19/12/2026 στις 21:00",
-    "winners": [
-      "ΔΗΜΗΤΡΗΣ ΠΕΤΡΟΠΌΥΛΟΣΠΟΛΥΜΝΙΑ ΛΙΒΑΝΟΥ"
     ]
   },
   {
@@ -133,20 +140,6 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-antonis-mitzelos-sto-mparaki-tis-didotou-19-12-2026-stis-2200/",
-    "eventTitle": "Ο Αντώνης Μιτζέλος στο Μπαράκι της Διδότου – 19/12/2026 στις 22:00",
-    "winners": [
-      "ΣΤΑΥΡΟΣ  ΠΕΛΕΚΑΣΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-ross-daly-synanta-ton-xari-lampraki-sto-theatre-of-the-no-19-12-2026-stis-2130/",
-    "eventTitle": "Ο Ross Daly συναντά τον Χάρη Λαμπράκη στο Theatre Of The No – 19/12/2026 στις 21:30",
-    "winners": [
-      "ΜΑΊΡΗ ΡΟΜΠΟΛΗΑΦΡΟΔΙΤΗ ΠΑΡΑΣΚΕΥΑΪΔΗ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-rita-antonopoulou-sto-stayro-tou-notou-plus-20-12-2026-stis-2000/",
     "eventTitle": "Η Ρίτα Αντωνοπούλου στο Σταυρό του Νότου Plus – 20/12/2026 στις 20:00",
     "winners": [
@@ -161,24 +154,10 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-the-end-mia-anatreptiki-mousikotheatriki-komodia-sto-theatre-of-the-no-19-12-2026-stis-1800/",
-    "eventTitle": "THE END! Μια ανατρεπτική μουσικοθεατρική κωμωδία στο Theatre Of The No – 19/12/2026 στις 18:00",
-    "winners": [
-      "ΧΑΡΑΛΑΜΠΟΣ ΚΕΙΣΟΓΛΟΥΒΑΓΓΕΛΗΣ ΝΙΚΟΛΙΔΑΚΗΣ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-mia-parea-tragoudia-me-tous-gianni-lekopoulo-areti-kokkinou-sto-41-street-cafe-20-12-2026-stis-2000/",
     "eventTitle": "“Μια παρέα τραγούδια” με τους Γιάννη Λεκόπουλο & Αρετή Κοκκίνου στο 41 Street Café – 20/12/2026 στις 20:00",
     "winners": [
       "ΜΑΡΙΑ  ΚΑΡΑΜΟΛΕΓΚΟΥ ΜΙΧΆΛΗΣ ΚΑΤΣΟΥΛΆΚΟΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-monik-filellin-i-mipos-to-antitheto-tou-aleksandrou-adamopoulou-sto-theatro-en-a-19-12-2026-stis-2100/",
-    "eventTitle": "“Η Μονίκ – Φιλέλλην ή μήπως το αντίθετο;” του Αλέξανδρου Αδαμόπουλου στο Θέατρο ΕΝ-Α – 19/12/2026 στις 21:00",
-    "winners": [
-      "ΧΑΡΗΣ ΜΑΖΑΡΑΚΗΣ"
     ]
   },
   {
@@ -189,24 +168,10 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-fokia-tou-manou-thiraiou-sto-theatro-avaton-19-12-2026-stis-2130/",
-    "eventTitle": "“Η Φώκια” του Μάνου Θηραίου στο Θέατρο Άβατον – 19/12/2026 στις 21:30",
-    "winners": [
-      "ΓΙΑΝΝΗΣ ΣΜΥΡΝΑΚΗΣ ΕΙΡΗΝΗ ΚΟΚΛΩΝΗΘΕΟΔΩΡΟΣ ΤΣΕΛΙΟΣ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-filos-mou-o-leyterakis-tou-alekou-sakellariou-stin-athinaiki-skini-kalvou-kalampoki-20-12-2026-stis-1930/",
     "eventTitle": "«Ο Φίλος μου ο Λευτεράκης» του Αλέκου Σακελλάριου στην Αθηναϊκή Σκηνή Κάλβου-Καλαμπόκη – 20/12/2026 στις 19:30",
     "winners": [
       "ΑΣΗΜΙΝΑ ΤΡΑΥΛΟΥΑΜΠΕΛΙΚΑΚΗΣ ΙΩΑΝΝΗΣΙΣΜΗΝΗ ΚΟΛΟΚΟΤΡΩΝΗΚΩΝΣΤΑΝΤΙΝΟΣ ΠΑΦΙΛΑΣΝΙΚΟΣ ΚΟΥΚΛΟΤΙΔΗΣΘΕΟΔΟΣΊΑ ΜΠΆΝΤΙΟΥΕΛΈΝΗ ΖΑΡΟΎΛΑΚΑΛΛΙΟΠΗ ΑΡΤΕΛΑΡΗΓΙΟΛΑΝΤΑ ΣΙΩΖΙΟΥNATALIA ANAGNOSTAKI"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-istories-na-skefteis-tou-antoni-karagianni-sto-theatro-mikros-kerameikos-19-12-2026-stis-2115/",
-    "eventTitle": "“Ιστορίες να σκεφτείς” του Αντώνη Καραγιάννη στο Θέατρο Μικρός Κεραμεικός – 19/12/2026 στις 21:15",
-    "winners": [
-      "ΓΙΆΝΝΗΣ ΞΗΡΟΤΎΡΗΣΦΩΤΕΙΝΉ  ΚΑΡΑΚΟΎΣΗ ΧΡΥΣΟΎΛΑ ΚΑΡΑΓΙΩΡΓΟΥΕΛΕΝΗ  ΜΕΝΕΞΕ ΓΕΩΡΓΙΟΣ ΣΕΡΕΠΕΤΣΗΣ"
     ]
   },
   {
@@ -217,24 +182,10 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-h-kiki-music-to-loulou-project-sto-piraeus-club-academy-kerdiste-proskliseis-19-12-2026-stis-1900/",
-    "eventTitle": "H KIKI MUSIC & ΤΟ ΛΟΥΛΟΥ PROJECT στο Piraeus Club Academy – Κερδίστε προσκλήσεις – 19/12/2026 στις 19:00",
-    "winners": [
-      "ΕΥΔΟΚΙΑ ΚΟΥΚΟΥΛΙΔΟΥΓΙΩΤΑ ΧΑΡΤΟΦΥΛΑΚΑ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-torkouato-tasso-tou-gkaite-se-skinothesia-giannou-perlegka-sto-theatro-roes-20-12-2026-stis-1900/",
     "eventTitle": "“Τορκουάτο Τάσσο” του Γκαίτε σε σκηνοθεσία Γιάννου Περλέγκα στο Θέατρο Ροές – 20/12/2026 στις 19:00",
     "winners": [
       "ΧΡΗΣΤΟΣ ΓΕΡΟΛΥΜΟΣΚΩΝΣΤΑΝΤΙΝΟΣ ΚΑΝΤΟΥΤΣΗΣΓΕΩΡΓΙΟΣ ΚΑΡΑΜΠΕΣΙΝΗΣΚΩΣΤΑΣ ΚΟΥΣΟΥΛΟΣΜΆΡΙΟΣ ΤΟΜΠΟΎΛΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-torkouato-tasso-tou-gkaite-se-skinothesia-giannou-perlegka-sto-theatro-roes-19-12-2026-stis-2030/",
-    "eventTitle": "“Τορκουάτο Τάσσο” του Γκαίτε σε σκηνοθεσία Γιάννου Περλέγκα στο Θέατρο Ροές – 19/12/2026 στις 20:30",
-    "winners": [
-      "ΑΓΓΕΛΙΚΗ ΞΕΝΟΥΙΩΑΝΝΗΣ ΜΑΡΟΥΔΑΣΑΝΤΩΝΊΑ ΚΊΤΣΟΥΑΧΙΛΛΈΑΣ ΚΑΡΑΛΉΣΑΔΆΜ ΤΣΙΡΩΝΗΣ"
     ]
   },
   {
@@ -245,13 +196,6 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-maria-kilaidoni-gia-3i-xronia-sto-patari-tou-theatrou-metaksourgeio-19-12-2026-stis-2300/",
-    "eventTitle": "Η Μαρία Κηλαηδόνη για 3η χρονιά στο “Πατάρι” του θεάτρου Μεταξουργείο – 19/12/2026 στις 23:00",
-    "winners": [
-      "ΑΝΤΩΝΙΑ ΤΖΩΡΤΖΑΚΗΣΑΡΑΝΤΟΣ ΤΖΟΡΤΖΗΣ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-oi-aorates-tou-paylos-vissarion-faloutsos-sto-theatro-lyxnos-texnis-kai-politismou-20-12-2026-stis-2100/",
     "eventTitle": "“ΟΙ ΑΟΡΑΤΕΣ” του Παύλος Βησσαρίων Φαλούτσος στο Θέατρο Λύχνος Τέχνης και Πολιτισμού – 20/12/2026 στις 21:00",
     "winners": [
@@ -259,123 +203,10 @@
     ]
   },
   {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/santa-claus-kingdom-to-megalytero-xristougenniatiko-parko-sto-m-e-c-paianias-19-12-2026-eos-25-12-2026/",
-    "eventTitle": "Santa Claus Kingdom: το μεγαλύτερο Χριστουγεννιάτικο Πάρκο στο Μ.Ε.C. Παιανίας – 19/12/2026 έως 25/12/2026",
-    "winners": [
-      "ΒΑΣΙΑ ΑΡΑΠΑΚΟΥ"
-    ]
-  },
-  {
     "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-to-teleytaio-debate-i-to-menou-tis-epanastasis-tou-nikou-kamtsi-sto-theatro-topos-allou-20-12-2026-stis-2030/",
     "eventTitle": "“Το Τελευταίο Debate ή Το Μενού της Επανάστασης” του Νίκου Καμτσή στο θέατρο Τόπος Αλλού – 20/12/2026 στις 20:30",
     "winners": [
       "ΑΝΤΩΝΗΣ ΔΗΜΗΤΡΙΟΥΔΉΜΗΤΡΑ ΣΤΡΙΜΠΑΚΟΥΕΥΑΓΓΕΛΊΑ  ΤΑΡΑΣΟΥΛΕΑ ΝΤΙΝΑ ΚΑΡΑΧΑΛΙΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-to-teleytaio-debate-i-to-menou-tis-epanastasis-tou-nikou-kamtsi-sto-theatro-topos-allou-19-12-2026-stis-2030/",
-    "eventTitle": "“Το Τελευταίο Debate ή Το Μενού της Επανάστασης” του Νίκου Καμτσή στο θέατρο Τόπος Αλλού – 19/12/2026 στις 20:30",
-    "winners": [
-      "ΑΣΗΜΙΝΑ ΑΛΕΞΟΠΟΥΛΟΥΘΕΌΔΩΡΟΣ ΚΑΡΥΏΤΗΣΕΡΜΙΟΝΗ ΒΑΡΒΑΡΟΠΟΥΛΟΥΚΟΡΑΛΙΑ ΖΕΡΒΕΑΟΡΑΤΙΟΣ ΠΑΝΤΟΥΛΑΣΠΑΝΔΏΡΑ ΜΑΛΛΙΑΡΟΎΔΗΜΗΤΡΑ ΒΑΜΒΑΚΑΛΟΥΚΑΣ ΒΛΑΒΙΑΝΟΣΓΕΩΡΓΙΑ ΝΤΑΚΑΣΟΦΊΑ ΚΩΝΣΤΑ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-einai-ayti-i-despoinis-tzoulia-sto-studio-kypselis-18-12-2026-stis-2100/",
-    "eventTitle": "“Είναι αυτή η Δεσποινίς Τζούλια;” στο Studio Κυψέλης – 18/12/2026 στις 21:00",
-    "winners": [
-      "ΒΑΣΙΛΙΚΉ  ΑΝΔΡΕΟΠΟΎΛΟΥ ΒΙΚΤΩΡ ΚΑΡΕΛΛΑΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-madagaskari-the-musical-sto-west-side-theater-theatro-ekthesiakou-kentrou-peristeriou-18-12-2026-stis-1900/",
-    "eventTitle": "“ΜΑΔΑΓΑΣΚΑΡΗ The Musical” στο West Side Theater (Θέατρο Εκθεσιακού Κέντρου Περιστερίου) – 18/12/2026 στις 19:00",
-    "winners": [
-      "ΑΣΗΜΊΝΑ ΣΤΑΜΑΤΕΛΟΠΟΥΛΟΥΧΡΉΣΤΟΣ ΚΟΥΛΟΥΜΠΉΣΚΥΡΙΑΚΉ  ΑΘΑΝΑΣΟΠΟΎΛΟΥ ΣΤΑΜΑΤΗΣ ΤΕΝΤΟΛΟΥΡΗΣΓΕΡΆΣΙΜΟΣ ΧΡΙΣΤΌΠΟΥΛΟΣΜΆΝΟΣ ΡΟΥΜΠΉΣΚΏΣΤΑΣ ΤΣΩΧΟΣΕΜΜΑΝΟΥΉΛ ΡΗΓΌΠΟΥΛΟΣΚΥΡΙΆΚΟΣ ΠΑΡΑΣΚΕΥΟΠΟΥΛΟΣΣΤΑΎΡΟΣ ΓΑΛΆΝΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-to-teleytaio-debate-i-to-menou-tis-epanastasis-tou-nikou-kamtsi-sto-theatro-topos-allou-18-12-2026-stis-2030/",
-    "eventTitle": "“Το Τελευταίο Debate ή Το Μενού της Επανάστασης” του Νίκου Καμτσή στο θέατρο Τόπος Αλλού – 18/12/2026 στις 20:30",
-    "winners": [
-      "ΕΥΘΥΜΙΟΣ; ΛΙΓΝΟΣΓΕΩΡΓΙΟΣ ΠΑΥΛΑΚΗΣΑΛΕΞΑΝΔΡΑ ΜΑΡΙΑ ΤΡΑΓΚΑΕΛΈΝΗ  ΓΙΑΝΝΟΎΧΟΥ ΣΤΈΦΑΝΟΣ ΚΩΝΣΤΑΝΤΟΥΔΑΚΗΣΕΛΕΝΗ ΝΤΑΛΑΚΑΚΑΤΕΡΙΝΑ ΣΟΥΜΠΑΣΗΑΓΓΕΛΙΚΉ  ΔΙΑΜΑΝΤΟΠΟΎΛΟΥ ΧΑΡΑ ΑΜΟΛΟΧΙΤΗ ΒΑΣΙΛΙΚΗ ΚΑΤΑΚΟΥΖΗΝΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-oi-firmes-tis-aggelikis-pardalidou-sto-theatro-alkmini-18-12-2026-stis-1800/",
-    "eventTitle": "“Οι φίρμες” της Αγγελικής Παρδαλίδου στο Θέατρο Αλκμήνη – 18/12/2026 στις 18:00",
-    "winners": [
-      "ΕΥΔΟΚΊΑ  ΡΆΜΜΟΥ ΚΩΝΣΤΑΝΤΙΝΟΣ ΚΟΥΤΡΟΥΜΠΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-ross-daly-synanta-ton-xari-lampraki-sto-theatre-of-the-no-18-12-2026-stis-2130/",
-    "eventTitle": "Ο Ross Daly συναντά τον Χάρη Λαμπράκη στο Theatre Of The No – 18/12/2026 στις 21:30",
-    "winners": [
-      "ΕΛΙΣΆΒΕΤ  ΛΑΪΝΆ ΑΝΕΣΤΗΣ ΚΟΚΚΑΚΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-giorgos-nikiforou-zervakis-sto-stayro-tou-notou-club-18-12-2026-stis-2130/",
-    "eventTitle": "Ο Γιώργος Νικηφόρου Ζερβάκης στο Σταυρό του Νότου CLUB – 18/12/2026 στις 21:30",
-    "winners": [
-      "ΧΡΗΣΤΟΣ ΑΥΓΟΥΣΤΑΚΗΣΒΑΣΙΛΙΚΗ ΚΑΤΣΑΡΗ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-gynaika-tis-zakythos-apo-tin-omada-simeio-fygis-sto-theatro-fournos-18-12-2026-stis-2100/",
-    "eventTitle": "“Η Γυναίκα της Ζάκυθος” από την Ομάδα Σημείο Φυγής στο Θέατρο Φούρνος – 18/12/2026 στις 21:00",
-    "winners": [
-      "ΛΈΝΑ ΜΑΚΡΉΕΥΆΓΓΕΛΟΣ  ΤΣΙΑΜΗΣ ΓΛΥΚΕΡΙΑ ΓΚΙΝΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-vavel-apo-tin-omada-blindspot-kai-ti-giota-argyropoulou-sto-dimotiko-theatro-peiraia-18-12-2026-stis-2030/",
-    "eventTitle": "“Βαβέλ” από την ομάδα blindspot και τη Γιώτα Αργυροπούλου στο Δημοτικό Θέατρο Πειραιά – 18/12/2026 στις 20:30",
-    "winners": [
-      "ΝΤΙΝΑ ΜΟΥΤΑΦΗΕΜΜΑΝΟΥΗΛ ΜΑΥΡΑΚΗΣΔΗΜΉΤΡΙΟΣ ΧΑΡΑΤΣΆΡΗΣΑΓΓΕΛΙΚΗ ΓΟΥΣΓΟΥΛΑΑΝΔΡΈΑΣ ΜΟΥΡΣΕΛΛΆΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-xristougenniatiki-symmoria-peripeteia-se-rodes-stin-afetiria-peripeteias-18-12-2026-stis-1920/",
-    "eventTitle": "“Χριστουγεννιάτικη Συμμορία Περιπέτεια σε ρόδες” στην ΑΦΕΤΗΡΙΑ – Περιπέτειας – 18/12/2026 στις 19:20",
-    "winners": [
-      "ΙΩΑΝΝΑ ΞΥΦΤΕΡΗZAHARENIA PLESSAΝΊΚΟΣ ΚΟΝΙΔΑΣΕΙΡΗΝΗ ΚΑΦΟΥΡΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-i-aggelina-sto-klakaz-18-12-2026-stis-2100/",
-    "eventTitle": "Η Aggelina στο Κλακάζ – 18/12/2026 στις 21:00",
-    "winners": [
-      "ΕΛΕΝΗ ΤΣΕΝΤΙΔΟΥ",
-      "ΘΕΟΦΙΛΟΣ ΘΕΟΔΩΡΙΔΗΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-prigkipisses-tou-xari-lymperopoulou-sto-theatro-mikros-kerameikos-18-12-2026-stis-2100/",
-    "eventTitle": "“Πριγκίπιsses” του Χάρη Λυμπερόπουλου στο Θέατρο Μικρός Κεραμεικός – 18/12/2026 στις 21:00",
-    "winners": [
-      "ΦΛΩΡΑ ΦΑΚΙΝΟΥΚΑΛΛΙΌΠΗ ΛΕΠΤΟΚΑΡΟΠΟΥΛΟΥΚΩΝΣΤΑΝΤΊΝΑ ΒΑΓΓΑΛΗΒΑΣΙΛΙΚΉ  ΣΕΪ́ΣΟΓΛΟΥ OLGA KARAILIA"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-torkouato-tasso-tou-gkaite-se-skinothesia-giannou-perlegka-sto-theatro-roes-18-12-2026-stis-2030/",
-    "eventTitle": "“Τορκουάτο Τάσσο” του Γκαίτε σε σκηνοθεσία Γιάννου Περλέγκα στο Θέατρο Ροές – 18/12/2026 στις 20:30",
-    "winners": [
-      "ΣΤΑΥΡΟΥΛΑ ΛΙΝΑΡΑΧΡΉΣΤΟΣ ΤΣΟΠΈΛΑΣΠΟΛΥΝΑ ΤΟΡΤΟΠΙΔΗΕΛΙΣΣΑΒΕΤ ΜΟΥΤΑΦΗΕΛΈΝΗ ΚΟΣΕΟΓΛΟΥ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-karagkiozis-by-night-mono-gia-enilikes-sto-theatro-avaton-kerdiste-proskliseis-18-12-2026-stis-2100/",
-    "eventTitle": "“Καραγκιόζης by night” – Mόνο για ενήλικες- στο θέατρο Άβατον -Κερδίστε προσκλήσεις – 18/12/2026 στις 21:00",
-    "winners": [
-      "ΓΕΝΕΡΑΛΗΣ ΣΤΥΛΙΑΝΟΣ"
-    ]
-  },
-  {
-    "eventUrl": "https://www.monopoli.gr/diagonismos/nikites-diagonismou-o-xristos-dantis-kai-i-eyrydiki-sto-stayro-tou-notou-plus-18-12-2026-stis-2130/",
-    "eventTitle": "Ο Χρήστος Δάντης και η Ευρυδίκη στο Σταυρό του Νότου Plus – 18/12/2026 στις 21:30",
-    "winners": [
-      "ΕΛΕΝΑ ΑΟΥΛΟΝΑ ΣΕΛΙΜΗΒΑΣΙΛΙΚΉ  ΖΑΜΠΟΥ"
     ]
   }
 ]
